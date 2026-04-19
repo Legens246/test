@@ -1,0 +1,14 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/nachosia",
+      "destination": "/nachosia/index.html"
+    },
+    {
+      "source": "/:username((?!_next|_assets|.*\\..*).+)",
+      "destination": "/[username].html"
+    }
+  ]
+}
